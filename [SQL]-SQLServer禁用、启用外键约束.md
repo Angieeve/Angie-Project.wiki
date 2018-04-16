@@ -39,3 +39,6 @@ Welcome to the Angie-Project wiki!
 `--某个数据库的所有表`
 `EXEC sp_MSforeachtable @command1='alter table ?  NOCHECK constraint all;`
 `EXEC sp_MSforeachtable @command1='alter table ?  CHECK constraint all;`
+
+
+### Reference:http://www.cnblogs.com/gguozhenqian/p/4063548.html
